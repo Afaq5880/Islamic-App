@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="emerald_900">#FF0A3A2C</color>
+    <color name="emerald_800">#FF0E4A38</color>
+    <color name="gold">#FFD4B062</color>
+    <color name="ivory">#FFFBF7EE</color>
+    <color name="window_bg">#FFFBF7EE</color>
+    <color name="ic_launcher_background">#FF0E4A38</color>
+</resources>

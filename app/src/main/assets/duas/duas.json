@@ -1,0 +1,487 @@
+{
+ "categories": [
+  {
+   "id": "morning",
+   "en": "Morning Adhkar",
+   "ur": "صبح کے اذکار",
+   "glyph": "sun",
+   "source": "adhkar:morning"
+  },
+  {
+   "id": "evening",
+   "en": "Evening Adhkar",
+   "ur": "شام کے اذکار",
+   "glyph": "moon",
+   "source": "adhkar:evening"
+  },
+  {
+   "id": "daily",
+   "en": "Daily Life",
+   "ur": "روزمرہ کی دعائیں",
+   "glyph": "home",
+   "items": [
+    {
+     "id": "wake_up",
+     "ar": "الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ",
+     "tr": "Alḥamdu lillāhil-ladhī aḥyānā baʿda mā amātanā wa ilayhin-nushūr",
+     "en": "All praise is for Allah who gave us life after having taken it from us, and to Him is the return.",
+     "ur": "تمام تعریفیں اللہ کے لیے ہیں جس نے ہمیں موت (نیند) کے بعد زندگی دی، اور اسی کی طرف لوٹ کر جانا ہے۔",
+     "ref": "Sahih al-Bukhari 6312",
+     "count": 1,
+     "noteEn": "On waking up",
+     "noteUr": "نیند سے بیدار ہونے پر",
+     "review": "pending"
+    },
+    {
+     "id": "sleep",
+     "ar": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+     "tr": "Bismika Allāhumma amūtu wa aḥyā",
+     "en": "In Your name, O Allah, I die and I live.",
+     "ur": "اے اللہ! تیرے ہی نام کے ساتھ میں مرتا (سوتا) ہوں اور جیتا (جاگتا) ہوں۔",
+     "ref": "Sahih al-Bukhari 6324",
+     "count": 1,
+     "noteEn": "Before sleeping",
+     "noteUr": "سونے سے پہلے",
+     "review": "pending"
+    },
+    {
+     "id": "toilet_enter",
+     "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْخُبُثِ وَالْخَبَائِثِ",
+     "tr": "Allāhumma innī aʿūdhu bika minal-khubuthi wal-khabāʾith",
+     "en": "O Allah, I seek refuge in You from evil and from evil beings.",
+     "ur": "اے اللہ! میں ناپاکی اور ناپاک مخلوق (شیاطین) سے تیری پناہ مانگتا ہوں۔",
+     "ref": "Sahih al-Bukhari 142; Sahih Muslim 375",
+     "count": 1,
+     "noteEn": "Before entering the toilet",
+     "noteUr": "بیت الخلاء میں داخل ہونے سے پہلے",
+     "review": "pending"
+    },
+    {
+     "id": "toilet_exit",
+     "ar": "غُفْرَانَكَ",
+     "tr": "Ghufrānak",
+     "en": "(I ask for) Your forgiveness.",
+     "ur": "(اے اللہ) میں تیری بخشش کا طلبگار ہوں۔",
+     "ref": "Sunan Abi Dawud 30; Jami at-Tirmidhi 7",
+     "count": 1,
+     "noteEn": "After leaving the toilet",
+     "noteUr": "بیت الخلاء سے نکلنے کے بعد",
+     "review": "pending"
+    },
+    {
+     "id": "after_wudu",
+     "ar": "أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
+     "tr": "Ashhadu an lā ilāha illallāhu waḥdahū lā sharīka lah, wa ashhadu anna Muḥammadan ʿabduhū wa rasūluh",
+     "en": "I bear witness that none has the right to be worshipped except Allah alone, without partner, and I bear witness that Muhammad is His servant and Messenger.",
+     "ur": "میں گواہی دیتا ہوں کہ اللہ کے سوا کوئی معبود نہیں، وہ اکیلا ہے، اس کا کوئی شریک نہیں، اور میں گواہی دیتا ہوں کہ محمد ﷺ اس کے بندے اور رسول ہیں۔",
+     "ref": "Sahih Muslim 234",
+     "count": 1,
+     "noteEn": "After wudu",
+     "noteUr": "وضو کے بعد",
+     "review": "pending"
+    },
+    {
+     "id": "leave_home",
+     "ar": "بِسْمِ اللَّهِ، تَوَكَّلْتُ عَلَى اللَّهِ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+     "tr": "Bismillāh, tawakkaltu ʿalallāh, wa lā ḥawla wa lā quwwata illā billāh",
+     "en": "In the name of Allah, I place my trust in Allah, and there is no might nor power except with Allah.",
+     "ur": "اللہ کے نام سے، میں نے اللہ پر بھروسہ کیا، اور اللہ کے بغیر نہ کوئی طاقت ہے نہ قوت۔",
+     "ref": "Sunan Abi Dawud 5095; Jami at-Tirmidhi 3426",
+     "count": 1,
+     "noteEn": "Leaving the home",
+     "noteUr": "گھر سے نکلتے وقت",
+     "review": "pending"
+    },
+    {
+     "id": "enter_mosque",
+     "ar": "اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ",
+     "tr": "Allāhummaf-taḥ lī abwāba raḥmatik",
+     "en": "O Allah, open for me the doors of Your mercy.",
+     "ur": "اے اللہ! میرے لیے اپنی رحمت کے دروازے کھول دے۔",
+     "ref": "Sahih Muslim 713",
+     "count": 1,
+     "noteEn": "Entering the masjid",
+     "noteUr": "مسجد میں داخل ہوتے وقت",
+     "review": "pending"
+    },
+    {
+     "id": "leave_mosque",
+     "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ",
+     "tr": "Allāhumma innī asʾaluka min faḍlik",
+     "en": "O Allah, I ask You of Your bounty.",
+     "ur": "اے اللہ! میں تجھ سے تیرے فضل کا سوال کرتا ہوں۔",
+     "ref": "Sahih Muslim 713",
+     "count": 1,
+     "noteEn": "Leaving the masjid",
+     "noteUr": "مسجد سے نکلتے وقت",
+     "review": "pending"
+    },
+    {
+     "id": "before_eating",
+     "ar": "بِسْمِ اللَّهِ",
+     "tr": "Bismillāh",
+     "en": "In the name of Allah.",
+     "ur": "اللہ کے نام سے۔",
+     "ref": "Sunan Abi Dawud 3767; Jami at-Tirmidhi 1858",
+     "count": 1,
+     "noteEn": "Before eating",
+     "noteUr": "کھانا شروع کرتے وقت",
+     "review": "pending"
+    },
+    {
+     "id": "forgot_bismillah",
+     "ar": "بِسْمِ اللَّهِ أَوَّلَهُ وَآخِرَهُ",
+     "tr": "Bismillāhi awwalahū wa ākhirah",
+     "en": "In the name of Allah, at its beginning and at its end.",
+     "ur": "اللہ کے نام سے، اس کے شروع میں بھی اور آخر میں بھی۔",
+     "ref": "Sunan Abi Dawud 3767; Jami at-Tirmidhi 1858",
+     "count": 1,
+     "noteEn": "If you forgot to say Bismillah at the start",
+     "noteUr": "اگر شروع میں بسم اللہ پڑھنا بھول جائیں",
+     "review": "pending"
+    },
+    {
+     "id": "after_eating",
+     "ar": "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي هَذَا وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلَا قُوَّةٍ",
+     "tr": "Alḥamdu lillāhil-ladhī aṭʿamanī hādhā wa razaqanīhi min ghayri ḥawlin minnī wa lā quwwah",
+     "en": "All praise is for Allah who fed me this and provided it for me without any might or power on my part.",
+     "ur": "تمام تعریفیں اللہ کے لیے ہیں جس نے مجھے یہ کھلایا اور میری کسی طاقت و قوت کے بغیر مجھے یہ رزق عطا کیا۔",
+     "ref": "Sunan Abi Dawud 4023; Jami at-Tirmidhi 3458",
+     "count": 1,
+     "noteEn": "After eating",
+     "noteUr": "کھانے کے بعد",
+     "review": "pending"
+    },
+    {
+     "id": "sneezing",
+     "ar": "الْحَمْدُ لِلَّهِ\nيَرْحَمُكَ اللَّهُ\nيَهْدِيكُمُ اللَّهُ وَيُصْلِحُ بَالَكُمْ",
+     "tr": "Alḥamdu lillāh — Yarḥamukallāh — Yahdīkumullāhu wa yuṣliḥu bālakum",
+     "en": "The one who sneezes says: All praise is for Allah. The listener replies: May Allah have mercy on you. The sneezer answers: May Allah guide you and set your affairs right.",
+     "ur": "چھینکنے والا کہے: الحمد للہ۔ سننے والا کہے: اللہ تم پر رحم کرے۔ چھینکنے والا جواب دے: اللہ تمہیں ہدایت دے اور تمہارا حال درست کرے۔",
+     "ref": "Sahih al-Bukhari 6224",
+     "count": 1,
+     "noteEn": "Sneezing and replying",
+     "noteUr": "چھینک اور اس کا جواب",
+     "review": "pending"
+    },
+    {
+     "id": "anger",
+     "ar": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+     "tr": "Aʿūdhu billāhi minash-shayṭānir-rajīm",
+     "en": "I seek refuge in Allah from Satan, the accursed.",
+     "ur": "میں شیطان مردود سے اللہ کی پناہ مانگتا ہوں۔",
+     "ref": "Sahih al-Bukhari 3282; Sahih Muslim 2610",
+     "count": 1,
+     "noteEn": "When angry",
+     "noteUr": "غصے کے وقت",
+     "review": "pending"
+    },
+    {
+     "id": "rain",
+     "ar": "اللَّهُمَّ صَيِّبًا نَافِعًا",
+     "tr": "Allāhumma ṣayyiban nāfiʿā",
+     "en": "O Allah, (make it) a beneficial rain.",
+     "ur": "اے اللہ! اسے نفع دینے والی بارش بنا دے۔",
+     "ref": "Sahih al-Bukhari 1032",
+     "count": 1,
+     "noteEn": "When it rains",
+     "noteUr": "بارش کے وقت",
+     "review": "pending"
+    },
+    {
+     "id": "after_salah",
+     "ar": "أَسْتَغْفِرُ اللَّهَ (٣)\nاللَّهُمَّ أَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ، تَبَارَكْتَ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ",
+     "tr": "Astaghfirullāh (3×) — Allāhumma antas-salām wa minkas-salām, tabārakta yā dhal-jalāli wal-ikrām",
+     "en": "I seek Allah's forgiveness (three times). O Allah, You are Peace and from You is peace. Blessed are You, O Possessor of majesty and honour.",
+     "ur": "میں اللہ سے بخشش مانگتا ہوں (تین بار)۔ اے اللہ! تو سلامتی والا ہے اور تجھ ہی سے سلامتی ہے، تو بابرکت ہے اے جلال اور عزت والے۔",
+     "ref": "Sahih Muslim 591",
+     "count": 1,
+     "noteEn": "After the obligatory prayer",
+     "noteUr": "فرض نماز کے بعد",
+     "review": "pending"
+    },
+    {
+     "id": "travel",
+     "quran": [
+      43,
+      13,
+      14
+     ],
+     "noteEn": "When setting off on a journey (also in Sahih Muslim 1342)",
+     "noteUr": "سفر پر روانہ ہوتے وقت (صحیح مسلم 1342 میں بھی)",
+     "review": "quran-text"
+    }
+   ]
+  },
+  {
+   "id": "quranic",
+   "en": "Duas from the Quran",
+   "ur": "قرآنی دعائیں",
+   "glyph": "quran",
+   "items": [
+    {
+     "id": "rabbana_dunya",
+     "quran": [
+      2,
+      201,
+      201
+     ],
+     "noteEn": "",
+     "noteUr": "",
+     "review": "quran-text"
+    },
+    {
+     "id": "rabbana_accept",
+     "quran": [
+      2,
+      127,
+      127
+     ],
+     "noteEn": "",
+     "noteUr": "",
+     "review": "quran-text"
+    },
+    {
+     "id": "rabbana_patience",
+     "quran": [
+      2,
+      250,
+      250
+     ],
+     "noteEn": "",
+     "noteUr": "",
+     "review": "quran-text"
+    },
+    {
+     "id": "rabbana_burden",
+     "quran": [
+      2,
+      286,
+      286
+     ],
+     "noteEn": "",
+     "noteUr": "",
+     "review": "quran-text"
+    },
+    {
+     "id": "rabbana_hearts",
+     "quran": [
+      3,
+      8,
+      8
+     ],
+     "noteEn": "",
+     "noteUr": "",
+     "review": "quran-text"
+    },
+    {
+     "id": "rabbana_forgive_excess",
+     "quran": [
+      3,
+      147,
+      147
+     ],
+     "noteEn": "",
+     "noteUr": "",
+     "review": "quran-text"
+    },
+    {
+     "id": "adam",
+     "quran": [
+      7,
+      23,
+      23
+     ],
+     "noteEn": "The supplication of Adam and Hawwa",
+     "noteUr": "حضرت آدم و حوا علیہما السلام کی دعا",
+     "review": "quran-text"
+    },
+    {
+     "id": "ibrahim_prayer",
+     "quran": [
+      14,
+      40,
+      41
+     ],
+     "noteEn": "",
+     "noteUr": "",
+     "review": "quran-text"
+    },
+    {
+     "id": "parents",
+     "quran": [
+      17,
+      24,
+      24
+     ],
+     "noteEn": "",
+     "noteUr": "",
+     "review": "quran-text"
+    },
+    {
+     "id": "cave",
+     "quran": [
+      18,
+      10,
+      10
+     ],
+     "noteEn": "",
+     "noteUr": "",
+     "review": "quran-text"
+    },
+    {
+     "id": "musa_chest",
+     "quran": [
+      20,
+      25,
+      28
+     ],
+     "noteEn": "The supplication of Musa (Moses)",
+     "noteUr": "حضرت موسیٰ علیہ السلام کی دعا",
+     "review": "quran-text"
+    },
+    {
+     "id": "knowledge",
+     "quran": [
+      20,
+      114,
+      114
+     ],
+     "noteEn": "",
+     "noteUr": "",
+     "review": "quran-text"
+    },
+    {
+     "id": "mercy",
+     "quran": [
+      23,
+      118,
+      118
+     ],
+     "noteEn": "",
+     "noteUr": "",
+     "review": "quran-text"
+    },
+    {
+     "id": "family",
+     "quran": [
+      25,
+      74,
+      74
+     ],
+     "noteEn": "",
+     "noteUr": "",
+     "review": "quran-text"
+    },
+    {
+     "id": "need",
+     "quran": [
+      28,
+      24,
+      24
+     ],
+     "noteEn": "",
+     "noteUr": "",
+     "review": "quran-text"
+    },
+    {
+     "id": "brothers",
+     "quran": [
+      59,
+      10,
+      10
+     ],
+     "noteEn": "",
+     "noteUr": "",
+     "review": "quran-text"
+    }
+   ]
+  },
+  {
+   "id": "distress",
+   "en": "Hardship & Worry",
+   "ur": "پریشانی اور فکر",
+   "glyph": "heart",
+   "items": [
+    {
+     "id": "distress",
+     "ar": "لَا إِلَهَ إِلَّا اللَّهُ الْعَظِيمُ الْحَلِيمُ، لَا إِلَهَ إِلَّا اللَّهُ رَبُّ الْعَرْشِ الْعَظِيمِ، لَا إِلَهَ إِلَّا اللَّهُ رَبُّ السَّمَاوَاتِ وَرَبُّ الْأَرْضِ وَرَبُّ الْعَرْشِ الْكَرِيمِ",
+     "tr": "Lā ilāha illallāhul-ʿAẓīmul-Ḥalīm, lā ilāha illallāhu Rabbul-ʿarshil-ʿaẓīm, lā ilāha illallāhu Rabbus-samāwāti wa Rabbul-arḍi wa Rabbul-ʿarshil-karīm",
+     "en": "None has the right to be worshipped except Allah, the Magnificent, the Forbearing. None has the right to be worshipped except Allah, Lord of the magnificent Throne. None has the right to be worshipped except Allah, Lord of the heavens, Lord of the earth and Lord of the noble Throne.",
+     "ur": "اللہ کے سوا کوئی معبود نہیں جو عظمت والا اور بردبار ہے۔ اللہ کے سوا کوئی معبود نہیں جو عرشِ عظیم کا رب ہے۔ اللہ کے سوا کوئی معبود نہیں جو آسمانوں کا رب، زمین کا رب اور عرشِ کریم کا رب ہے۔",
+     "ref": "Sahih al-Bukhari 6346; Sahih Muslim 2730",
+     "count": 1,
+     "noteEn": "In times of distress",
+     "noteUr": "پریشانی کے وقت",
+     "review": "pending"
+    },
+    {
+     "id": "anxiety",
+     "ar": "اللَّهُمَّ رَحْمَتَكَ أَرْجُو فَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ، وَأَصْلِحْ لِي شَأْنِي كُلَّهُ، لَا إِلَهَ إِلَّا أَنْتَ",
+     "tr": "Allāhumma raḥmataka arjū fa lā takilnī ilā nafsī ṭarfata ʿayn, wa aṣliḥ lī shaʾnī kullah, lā ilāha illā ant",
+     "en": "O Allah, it is Your mercy that I hope for, so do not leave me to myself even for the blink of an eye, and set right all my affairs. None has the right to be worshipped except You.",
+     "ur": "اے اللہ! میں تیری ہی رحمت کی امید رکھتا ہوں، پس مجھے پلک جھپکنے کے برابر بھی میرے نفس کے حوالے نہ کر، اور میرے تمام معاملات درست فرما دے، تیرے سوا کوئی معبود نہیں۔",
+     "ref": "Sunan Abi Dawud 5090",
+     "count": 1,
+     "noteEn": "When worried",
+     "noteUr": "فکر اور بے چینی کے وقت",
+     "review": "pending"
+    },
+    {
+     "id": "yunus",
+     "quran": [
+      21,
+      87,
+      87
+     ],
+     "noteEn": "The supplication of Yunus (Jonah)",
+     "noteUr": "حضرت یونس علیہ السلام کی دعا",
+     "review": "quran-text"
+    },
+    {
+     "id": "hasbunallah",
+     "quran": [
+      3,
+      173,
+      173
+     ],
+     "noteEn": "Contains: Allah is sufficient for us",
+     "noteUr": "اس میں ہے: ہمیں اللہ کافی ہے",
+     "review": "quran-text"
+    }
+   ]
+  },
+  {
+   "id": "ramadan",
+   "en": "Ramadan",
+   "ur": "رمضان",
+   "glyph": "lantern",
+   "items": [
+    {
+     "id": "iftar",
+     "ar": "ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ، وَثَبَتَ الْأَجْرُ إِنْ شَاءَ اللَّهُ",
+     "tr": "Dhahabaẓ-ẓamaʾu wabtallatil-ʿurūqu wa thabatal-ajru in shāʾ Allāh",
+     "en": "The thirst has gone, the veins are moistened, and the reward is confirmed, if Allah wills.",
+     "ur": "پیاس چلی گئی، رگیں تر ہو گئیں، اور اگر اللہ نے چاہا تو اجر ثابت ہو گیا۔",
+     "ref": "Sunan Abi Dawud 2357",
+     "count": 1,
+     "noteEn": "When breaking the fast",
+     "noteUr": "روزہ افطار کرتے وقت",
+     "review": "pending"
+    },
+    {
+     "id": "laylatul_qadr",
+     "ar": "اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي",
+     "tr": "Allāhumma innaka ʿafuwwun tuḥibbul-ʿafwa faʿfu ʿannī",
+     "en": "O Allah, You are Most Pardoning and You love to pardon, so pardon me.",
+     "ur": "اے اللہ! تو بہت معاف کرنے والا ہے، معاف کرنے کو پسند کرتا ہے، پس مجھے معاف فرما دے۔",
+     "ref": "Jami at-Tirmidhi 3513; Sunan Ibn Majah 3850",
+     "count": 1,
+     "noteEn": "In the last ten nights (Laylat al-Qadr)",
+     "noteUr": "آخری عشرے کی راتوں میں (لیلۃ القدر)",
+     "review": "pending"
+    }
+   ]
+  }
+ ]
+}

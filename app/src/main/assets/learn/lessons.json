@@ -1,0 +1,526 @@
+{
+ "lessons": [
+  {
+   "id": "pillars",
+   "titleEn": "The Five Pillars of Islam",
+   "titleUr": "اسلام کے پانچ ارکان",
+   "subEn": "The foundations every Muslim builds on",
+   "subUr": "وہ بنیادیں جن پر ہر مسلمان کا دین قائم ہے",
+   "minutes": 4,
+   "glyph": "mosque",
+   "sections": [
+    {
+     "hEn": "Islam is built on five",
+     "hUr": "اسلام کی بنیاد پانچ چیزوں پر ہے",
+     "bEn": "The Prophet ﷺ said that Islam is built upon five pillars. Together they shape a Muslim's belief, worship and character.",
+     "bUr": "نبی کریم ﷺ نے فرمایا کہ اسلام کی بنیاد پانچ چیزوں پر رکھی گئی ہے۔ یہ ارکان مسلمان کے عقیدے، عبادت اور کردار کو تشکیل دیتے ہیں۔"
+    },
+    {
+     "hEn": "1. Shahadah — testimony of faith",
+     "hUr": "۱۔ شہادت — ایمان کی گواہی",
+     "bEn": "Bearing witness that none has the right to be worshipped except Allah, and that Muhammad ﷺ is His Messenger.",
+     "bUr": "یہ گواہی دینا کہ اللہ کے سوا کوئی معبود نہیں اور محمد ﷺ اللہ کے رسول ہیں۔"
+    },
+    {
+     "hEn": "2. Salah — the five daily prayers",
+     "hUr": "۲۔ نماز — پانچ وقت کی نماز",
+     "bEn": "Establishing the five obligatory prayers at their times: Fajr, Dhuhr, Asr, Maghrib and Isha.",
+     "bUr": "پانچ فرض نمازوں کو ان کے وقت پر قائم کرنا: فجر، ظہر، عصر، مغرب اور عشاء۔"
+    },
+    {
+     "hEn": "3. Zakah — obligatory charity",
+     "hUr": "۳۔ زکوٰۃ — فرض صدقہ",
+     "bEn": "Giving a set portion of eligible wealth each lunar year to those entitled to it, once it reaches the minimum threshold (nisab).",
+     "bUr": "نصاب تک پہنچنے والے مال میں سے ہر قمری سال ایک مقررہ حصہ مستحقین کو دینا۔"
+    },
+    {
+     "hEn": "4. Sawm — fasting in Ramadan",
+     "hUr": "۴۔ روزہ — رمضان کے روزے",
+     "bEn": "Fasting from dawn (Fajr) until sunset (Maghrib) throughout the month of Ramadan.",
+     "bUr": "رمضان کے پورے مہینے فجر سے مغرب تک روزہ رکھنا۔"
+    },
+    {
+     "hEn": "5. Hajj — pilgrimage to Makkah",
+     "hUr": "۵۔ حج — مکہ مکرمہ کا سفر",
+     "bEn": "Performing Hajj once in a lifetime for every adult Muslim who is physically and financially able.",
+     "bUr": "ہر بالغ مسلمان پر جو جسمانی اور مالی استطاعت رکھتا ہو، زندگی میں ایک بار حج کرنا۔"
+    }
+   ],
+   "quiz": [
+    {
+     "qEn": "How many pillars is Islam built upon?",
+     "qUr": "اسلام کی بنیاد کتنے ارکان پر ہے؟",
+     "oEn": [
+      "Three",
+      "Five",
+      "Six",
+      "Seven"
+     ],
+     "oUr": [
+      "تین",
+      "پانچ",
+      "چھ",
+      "سات"
+     ],
+     "a": 1
+    },
+    {
+     "qEn": "Which pillar is performed once in a lifetime by those able?",
+     "qUr": "کون سا رکن استطاعت رکھنے والوں پر زندگی میں ایک بار فرض ہے؟",
+     "oEn": [
+      "Zakah",
+      "Salah",
+      "Hajj",
+      "Sawm"
+     ],
+     "oUr": [
+      "زکوٰۃ",
+      "نماز",
+      "حج",
+      "روزہ"
+     ],
+     "a": 2
+    },
+    {
+     "qEn": "Fasting in Ramadan lasts from…",
+     "qUr": "رمضان کا روزہ کب سے کب تک ہوتا ہے؟",
+     "oEn": [
+      "Sunrise to sunset",
+      "Fajr to Maghrib",
+      "Fajr to Isha",
+      "Dhuhr to Maghrib"
+     ],
+     "oUr": [
+      "طلوعِ آفتاب سے غروب تک",
+      "فجر سے مغرب تک",
+      "فجر سے عشاء تک",
+      "ظہر سے مغرب تک"
+     ],
+     "a": 1
+    }
+   ],
+   "refs": [
+    "Sahih al-Bukhari 8",
+    "Sahih Muslim 16"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "iman",
+   "titleEn": "The Six Articles of Faith",
+   "titleUr": "ایمان کے چھ ارکان",
+   "subEn": "What a Muslim believes in the heart",
+   "subUr": "وہ باتیں جن پر مسلمان دل سے ایمان رکھتا ہے",
+   "minutes": 4,
+   "glyph": "star",
+   "sections": [
+    {
+     "hEn": "The hadith of Jibril",
+     "hUr": "حدیثِ جبرائیل",
+     "bEn": "When the angel Jibril asked the Prophet ﷺ about faith (iman), he named six matters that a believer affirms.",
+     "bUr": "جب حضرت جبرائیل علیہ السلام نے نبی کریم ﷺ سے ایمان کے بارے میں پوچھا تو آپ ﷺ نے چھ باتیں بیان فرمائیں۔"
+    },
+    {
+     "hEn": "Belief in Allah",
+     "hUr": "اللہ پر ایمان",
+     "bEn": "Believing in Allah, His oneness, His names and His attributes.",
+     "bUr": "اللہ تعالیٰ پر، اس کی وحدانیت، اس کے ناموں اور صفات پر ایمان۔"
+    },
+    {
+     "hEn": "His angels and His books",
+     "hUr": "فرشتوں اور کتابوں پر ایمان",
+     "bEn": "Believing in the angels He created, and in the scriptures He revealed, the last of which is the Quran.",
+     "bUr": "اللہ کے پیدا کیے ہوئے فرشتوں پر، اور اس کی نازل کردہ کتابوں پر ایمان، جن میں آخری قرآن مجید ہے۔"
+    },
+    {
+     "hEn": "His messengers",
+     "hUr": "رسولوں پر ایمان",
+     "bEn": "Believing in all of Allah's messengers, the last of whom is Muhammad ﷺ.",
+     "bUr": "اللہ کے تمام رسولوں پر ایمان، جن میں آخری حضرت محمد ﷺ ہیں۔"
+    },
+    {
+     "hEn": "The Last Day and divine decree",
+     "hUr": "آخرت کے دن اور تقدیر پر ایمان",
+     "bEn": "Believing in the Day of Judgement, and in Allah's decree (qadar), its good and its bad.",
+     "bUr": "قیامت کے دن پر، اور اللہ کی تقدیر پر، اس کی بھلائی اور برائی سمیت، ایمان۔"
+    }
+   ],
+   "quiz": [
+    {
+     "qEn": "How many articles of faith are there?",
+     "qUr": "ایمان کے کتنے ارکان ہیں؟",
+     "oEn": [
+      "Four",
+      "Five",
+      "Six",
+      "Ten"
+     ],
+     "oUr": [
+      "چار",
+      "پانچ",
+      "چھ",
+      "دس"
+     ],
+     "a": 2
+    },
+    {
+     "qEn": "The last revealed scripture is…",
+     "qUr": "آخری نازل شدہ کتاب کون سی ہے؟",
+     "oEn": [
+      "The Torah",
+      "The Quran",
+      "The Injil",
+      "The Zabur"
+     ],
+     "oUr": [
+      "تورات",
+      "قرآن مجید",
+      "انجیل",
+      "زبور"
+     ],
+     "a": 1
+    },
+    {
+     "qEn": "Which hadith lists the articles of faith?",
+     "qUr": "کون سی حدیث ایمان کے ارکان بیان کرتی ہے؟",
+     "oEn": [
+      "Hadith of Jibril",
+      "Hadith of intentions",
+      "Hadith of mercy",
+      "Hadith of the cave"
+     ],
+     "oUr": [
+      "حدیثِ جبرائیل",
+      "حدیثِ نیت",
+      "حدیثِ رحمت",
+      "حدیثِ غار"
+     ],
+     "a": 0
+    }
+   ],
+   "refs": [
+    "Sahih Muslim 8"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "wudu",
+   "titleEn": "How to Perform Wudu",
+   "titleUr": "وضو کا طریقہ",
+   "subEn": "Step-by-step purification before prayer",
+   "subUr": "نماز سے پہلے طہارت، قدم بہ قدم",
+   "minutes": 5,
+   "glyph": "water",
+   "sections": [
+    {
+     "hEn": "The obligatory parts",
+     "hUr": "وضو کے فرائض",
+     "bEn": "Allah commands in Surah Al-Ma'idah (5:6) to wash the face, the arms up to the elbows, wipe the head and wash the feet up to the ankles.",
+     "bUr": "اللہ تعالیٰ نے سورۃ المائدہ (5:6) میں چہرہ دھونے، کہنیوں سمیت ہاتھ دھونے، سر کا مسح کرنے اور ٹخنوں سمیت پاؤں دھونے کا حکم دیا ہے۔"
+    },
+    {
+     "hEn": "1. Intention and Bismillah",
+     "hUr": "۱۔ نیت اور بسم اللہ",
+     "bEn": "Make the intention in your heart and begin with \"Bismillah\".",
+     "bUr": "دل میں نیت کریں اور ”بسم اللہ“ سے آغاز کریں۔"
+    },
+    {
+     "hEn": "2. Hands, mouth and nose",
+     "hUr": "۲۔ ہاتھ، منہ اور ناک",
+     "bEn": "Wash both hands, rinse the mouth, and rinse the nose — each three times.",
+     "bUr": "دونوں ہاتھ دھوئیں، کلی کریں اور ناک میں پانی ڈالیں — ہر ایک تین بار۔"
+    },
+    {
+     "hEn": "3. Face and arms",
+     "hUr": "۳۔ چہرہ اور بازو",
+     "bEn": "Wash the whole face three times, then each arm up to and including the elbow three times, starting with the right.",
+     "bUr": "پورا چہرہ تین بار دھوئیں، پھر ہر بازو کہنی سمیت تین بار دھوئیں، دائیں سے شروع کریں۔"
+    },
+    {
+     "hEn": "4. Head and ears",
+     "hUr": "۴۔ سر اور کان",
+     "bEn": "Wipe over the head with wet hands, then wipe the ears.",
+     "bUr": "گیلے ہاتھوں سے سر کا مسح کریں، پھر کانوں کا مسح کریں۔"
+    },
+    {
+     "hEn": "5. Feet",
+     "hUr": "۵۔ پاؤں",
+     "bEn": "Wash each foot up to and including the ankles three times, starting with the right.",
+     "bUr": "ہر پاؤں ٹخنوں سمیت تین بار دھوئیں، دائیں سے شروع کریں۔"
+    },
+    {
+     "hEn": "A note on schools",
+     "hUr": "فقہی مسالک کے بارے میں",
+     "bEn": "Scholars of the different schools describe some details differently. Follow the guidance of a qualified teacher you trust.",
+     "bUr": "مختلف فقہی مسالک کے علماء بعض تفصیلات مختلف بیان کرتے ہیں۔ کسی معتبر عالم کی رہنمائی پر عمل کریں۔"
+    }
+   ],
+   "quiz": [
+    {
+     "qEn": "Which surah mentions the obligatory parts of wudu?",
+     "qUr": "وضو کے فرائض کس سورت میں بیان ہوئے ہیں؟",
+     "oEn": [
+      "Al-Baqarah",
+      "Al-Ma'idah",
+      "Yasin",
+      "Al-Mulk"
+     ],
+     "oUr": [
+      "البقرہ",
+      "المائدہ",
+      "یٰس",
+      "الملک"
+     ],
+     "a": 1
+    },
+    {
+     "qEn": "The arms are washed up to…",
+     "qUr": "بازو کہاں تک دھوئے جاتے ہیں؟",
+     "oEn": [
+      "The wrists",
+      "The elbows",
+      "The shoulders",
+      "The fingers"
+     ],
+     "oUr": [
+      "کلائیوں تک",
+      "کہنیوں سمیت",
+      "کندھوں تک",
+      "انگلیوں تک"
+     ],
+     "a": 1
+    },
+    {
+     "qEn": "Which part is wiped rather than washed?",
+     "qUr": "کس حصے کا مسح کیا جاتا ہے، دھویا نہیں جاتا؟",
+     "oEn": [
+      "Face",
+      "Feet",
+      "Head",
+      "Hands"
+     ],
+     "oUr": [
+      "چہرہ",
+      "پاؤں",
+      "سر",
+      "ہاتھ"
+     ],
+     "a": 2
+    }
+   ],
+   "refs": [
+    "Quran 5:6",
+    "Sahih al-Bukhari 159",
+    "Sahih Muslim 226"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "salah",
+   "titleEn": "The Five Daily Prayers",
+   "titleUr": "پانچ وقت کی نماز",
+   "subEn": "Names, times and obligatory rak'ahs",
+   "subUr": "نام، اوقات اور فرض رکعتیں",
+   "minutes": 4,
+   "glyph": "mosque",
+   "sections": [
+    {
+     "hEn": "Prayer at fixed times",
+     "hUr": "مقررہ اوقات پر نماز",
+     "bEn": "The Quran describes prayer as a duty enjoined on the believers at fixed times (4:103).",
+     "bUr": "قرآن مجید کے مطابق نماز مومنوں پر مقررہ اوقات میں فرض ہے (4:103)۔"
+    },
+    {
+     "hEn": "Fajr — 2 rak'ahs",
+     "hUr": "فجر — ۲ رکعت فرض",
+     "bEn": "From true dawn until sunrise.",
+     "bUr": "صبح صادق سے طلوعِ آفتاب تک۔"
+    },
+    {
+     "hEn": "Dhuhr — 4 rak'ahs",
+     "hUr": "ظہر — ۴ رکعت فرض",
+     "bEn": "After the sun passes its highest point.",
+     "bUr": "زوالِ آفتاب کے بعد۔"
+    },
+    {
+     "hEn": "Asr — 4 rak'ahs",
+     "hUr": "عصر — ۴ رکعت فرض",
+     "bEn": "In the afternoon. Its start time differs between the Hanafi view and the majority view, which is why Deenora lets you choose.",
+     "bUr": "سہ پہر کے وقت۔ اس کے آغاز کا وقت حنفی اور جمہور کے نزدیک مختلف ہے، اسی لیے دینورا میں آپ انتخاب کر سکتے ہیں۔"
+    },
+    {
+     "hEn": "Maghrib — 3 rak'ahs",
+     "hUr": "مغرب — ۳ رکعت فرض",
+     "bEn": "Just after sunset.",
+     "bUr": "غروبِ آفتاب کے فوراً بعد۔"
+    },
+    {
+     "hEn": "Isha — 4 rak'ahs",
+     "hUr": "عشاء — ۴ رکعت فرض",
+     "bEn": "After the twilight has disappeared.",
+     "bUr": "شفق غائب ہونے کے بعد۔"
+    }
+   ],
+   "quiz": [
+    {
+     "qEn": "How many obligatory rak'ahs are in Maghrib?",
+     "qUr": "مغرب میں کتنی فرض رکعتیں ہیں؟",
+     "oEn": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "oUr": [
+      "۲",
+      "۳",
+      "۴",
+      "۵"
+     ],
+     "a": 1
+    },
+    {
+     "qEn": "Fajr's time ends at…",
+     "qUr": "فجر کا وقت کب ختم ہوتا ہے؟",
+     "oEn": [
+      "Sunrise",
+      "Noon",
+      "Sunset",
+      "Midnight"
+     ],
+     "oUr": [
+      "طلوعِ آفتاب",
+      "دوپہر",
+      "غروبِ آفتاب",
+      "آدھی رات"
+     ],
+     "a": 0
+    },
+    {
+     "qEn": "Which prayer's start time differs between schools?",
+     "qUr": "کس نماز کا آغاز مختلف مسالک میں مختلف ہے؟",
+     "oEn": [
+      "Fajr",
+      "Asr",
+      "Maghrib",
+      "Dhuhr"
+     ],
+     "oUr": [
+      "فجر",
+      "عصر",
+      "مغرب",
+      "ظہر"
+     ],
+     "a": 1
+    }
+   ],
+   "refs": [
+    "Quran 4:103",
+    "Quran 17:78",
+    "Quran 11:114"
+   ],
+   "review": "pending"
+  },
+  {
+   "id": "fasting",
+   "titleEn": "Fasting in Ramadan",
+   "titleUr": "رمضان کے روزے",
+   "subEn": "Essentials for the blessed month",
+   "subUr": "مبارک مہینے کی بنیادی باتیں",
+   "minutes": 4,
+   "glyph": "lantern",
+   "sections": [
+    {
+     "hEn": "Prescribed for you",
+     "hUr": "تم پر فرض کیے گئے",
+     "bEn": "Fasting was prescribed for the believers as it was for those before them, so that they may attain taqwa (2:183).",
+     "bUr": "روزے مومنوں پر اسی طرح فرض کیے گئے جیسے پہلے لوگوں پر کیے گئے تھے، تاکہ وہ پرہیزگار بنیں (2:183)۔"
+    },
+    {
+     "hEn": "From dawn to sunset",
+     "hUr": "صبح صادق سے غروبِ آفتاب تک",
+     "bEn": "The fast begins at true dawn (Fajr) and ends at sunset (Maghrib) (2:187).",
+     "bUr": "روزہ صبح صادق (فجر) سے شروع ہو کر غروبِ آفتاب (مغرب) پر ختم ہوتا ہے (2:187)۔"
+    },
+    {
+     "hEn": "Suhoor and iftar",
+     "hUr": "سحری اور افطار",
+     "bEn": "The Prophet ﷺ encouraged eating suhoor, saying there is blessing in it, and hastening to break the fast once the sun has set.",
+     "bUr": "نبی کریم ﷺ نے سحری کھانے کی ترغیب دی کہ اس میں برکت ہے، اور غروبِ آفتاب کے بعد افطار میں جلدی کرنے کی تعلیم دی۔"
+    },
+    {
+     "hEn": "Those who may be excused",
+     "hUr": "جنہیں رخصت ہے",
+     "bEn": "Those who are ill or travelling may make up the missed days later (2:184–185). Ask a scholar about your own situation.",
+     "bUr": "بیمار یا مسافر بعد میں چھوٹے ہوئے روزوں کی قضا کر سکتے ہیں (2:184–185)۔ اپنی صورتحال کے بارے میں عالم سے پوچھیں۔"
+    },
+    {
+     "hEn": "The last ten nights",
+     "hUr": "آخری عشرہ",
+     "bEn": "Laylat al-Qadr is sought in the odd nights of the last ten nights of Ramadan.",
+     "bUr": "لیلۃ القدر کو رمضان کے آخری عشرے کی طاق راتوں میں تلاش کیا جاتا ہے۔"
+    }
+   ],
+   "quiz": [
+    {
+     "qEn": "The fast ends at…",
+     "qUr": "روزہ کب ختم ہوتا ہے؟",
+     "oEn": [
+      "Asr",
+      "Maghrib (sunset)",
+      "Isha",
+      "Midnight"
+     ],
+     "oUr": [
+      "عصر",
+      "مغرب (غروبِ آفتاب)",
+      "عشاء",
+      "آدھی رات"
+     ],
+     "a": 1
+    },
+    {
+     "qEn": "In which nights is Laylat al-Qadr sought?",
+     "qUr": "لیلۃ القدر کن راتوں میں تلاش کی جاتی ہے؟",
+     "oEn": [
+      "First ten nights",
+      "Middle nights",
+      "Odd nights of the last ten",
+      "Any Friday"
+     ],
+     "oUr": [
+      "پہلے عشرے میں",
+      "درمیانی راتوں میں",
+      "آخری عشرے کی طاق راتوں میں",
+      "کسی بھی جمعہ کو"
+     ],
+     "a": 2
+    },
+    {
+     "qEn": "The verse 'Fasting is prescribed for you' is in…",
+     "qUr": "”تم پر روزے فرض کیے گئے“ والی آیت کہاں ہے؟",
+     "oEn": [
+      "Al-Baqarah 2:183",
+      "Al-Imran 3:8",
+      "Yasin 36:1",
+      "Al-Ikhlas 112:1"
+     ],
+     "oUr": [
+      "البقرہ 2:183",
+      "آل عمران 3:8",
+      "یٰس 36:1",
+      "الاخلاص 112:1"
+     ],
+     "a": 0
+    }
+   ],
+   "refs": [
+    "Quran 2:183–187",
+    "Sahih al-Bukhari 1923",
+    "Sahih al-Bukhari 1957",
+    "Sahih al-Bukhari 2017"
+   ],
+   "review": "pending"
+  }
+ ]
+}
