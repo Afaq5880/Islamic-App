@@ -5,6 +5,9 @@ on:
     branches: [ main ]
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -27,3 +30,11 @@ jobs:
         with:
           name: Deenora-debug-apk
           path: app/build/outputs/apk/debug/app-debug.apk
+
+      - name: Publish APK to the "latest" release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp app/build/outputs/apk/debug/app-debug.apk Deenora.apk
+          gh release delete latest --yes --cleanup-tag || true
+          gh release create latest Deenora.apk --prerelease --title "Deenora (latest build)" --notes "Debug APK built from the latest commit on main. Android 8.0+."
